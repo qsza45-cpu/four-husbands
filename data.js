@@ -1,5 +1,5 @@
 // 크랙에 올린 뒤 주소를 넣으면 마지막 화면에 단추가 생긴다
-const CRACK_URL='';
+const CRACK_URL='https://crack.wrtn.ai/detail/6b2f9e0d81ca53986708a1fc';
 // f: 얼굴 자리, r: 반지 자리 (그림 안 비율)
 const MEN={
  casper:{n:'카스퍼',full:'카스퍼 하겐',job:'북부 공작',eye:30,f:[.55,.31],r:[.908,.783],bg:'woodyard',no:'부인이라니. 사람 잘못 보셨소.',yes:'……불렀소?'},
